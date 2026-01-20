@@ -1,0 +1,7 @@
+.agent/
+AGENTS.md
+
+openspec/
+
+venv/
+__pycache__/
